@@ -1,17 +1,20 @@
 # Hi, I'm Kinsa
 
-I co-host [Open Interest](https://openinteresthq.com/), conversations with founders and funds in AI and crypto, recorded live at conferences.
+I build tools to plan my day, study from my notes, and fit one more ride into a trip to Disneyland.
 
-I also build small tools for planning and for working with AI assistants.
+## What I'm building
 
-## Projects
+**[Kinsabots](https://github.com/kinsidar/kinsabots)** · [Try the demo](https://kinsidar.github.io/kinsabots/)  
+Plan your day alongside your AI assistants in a workspace you can host yourself. See what's due, what needs your review, and which goal each task belongs to.
 
-- **[Kinsabots](https://github.com/kinsidar/kinsabots)** - A self-hosted workspace for planning your day and coordinating AI assistants. [Try the demo](https://kinsidar.github.io/kinsabots/)
-- **[Socratic Tutor](https://github.com/kinsidar/socratic-tutor)** - A tutor that teaches by asking you one question at a time. It runs on a model you already have.
-- **[Disneyland Day Planner](https://github.com/kinsidar/disneyland-day-planner)** - A phone-first pick list, walking map and day schedule for Disneyland and California Adventure. [Open the app](https://kinsidar.github.io/disneyland-day-planner/)
+**[Socratic Tutor](https://github.com/kinsidar/socratic-tutor)** · [Quick start](https://github.com/kinsidar/socratic-tutor#quick-start)  
+Paste your notes or pick a topic. The tutor asks one question at a time and uses your answers to decide what to ask next. Bring your own model or AI subscription.
+
+**[Disneyland Day Planner](https://github.com/kinsidar/disneyland-day-planner)** · [Plan a visit](https://kinsidar.github.io/disneyland-day-planner/)  
+Pick your rides, snacks, and shows. Get a walking route and a schedule for Disneyland and California Adventure, with options when showtimes overlap.
 
 ## Open Interest
 
-The story before it settles.
+I co-host [Open Interest](https://openinteresthq.com/), a podcast where we ask founders and investors in crypto and AI about the decisions behind what they're building.
 
-[Episodes](https://openinteresthq.com/episodes/) · [YouTube](https://www.youtube.com/@openinteresthq) · [Spotify](https://open.spotify.com/show/6D7Tf6kEUyexF7HQ7jJh90) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/open-interest/id6823658643) · [X](https://x.com/openinterest_hq)
+[Browse episodes](https://openinteresthq.com/episodes/) · [Ask Open Interest](https://openinteresthq.com/ask/) · [YouTube](https://www.youtube.com/@openinteresthq) · [Spotify](https://open.spotify.com/show/6D7Tf6kEUyexF7HQ7jJh90) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/open-interest/id6823658643) · [X](https://x.com/openinterest_hq)
